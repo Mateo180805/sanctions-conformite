@@ -1,19 +1,15 @@
 {
   "ACPR": {
-    "date": "2026-11-12",
+    "date": "2026-11-16",
     "lignes_dans_la_liste_officielle": 113,
     "decisions_dans_la_base": 111,
-    "nouvelles": [
-      "ACPR-2024-01",
-      "ACPR-2024-06",
-      "ACPR-2025-01"
-    ],
+    "nouvelles": [],
     "modifiees": [],
     "anomalies_du_site": [],
     "erreurs": []
   },
   "AMF": {
-    "date": "2026-11-13",
+    "date": "2026-11-16",
     "lignes_dans_la_liste_officielle": 280,
     "decisions_dans_la_base": 280,
     "nouvelles": [],
