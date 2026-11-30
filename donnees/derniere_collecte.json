@@ -1,6 +1,6 @@
 {
   "ACPR": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "lignes_dans_la_liste_officielle": 113,
     "decisions_dans_la_base": 111,
     "nouvelles": [],
@@ -9,12 +9,10 @@
     "erreurs": []
   },
   "AMF": {
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "lignes_dans_la_liste_officielle": 281,
     "decisions_dans_la_base": 281,
-    "nouvelles": [
-      "AMF-SAN-2026-08"
-    ],
+    "nouvelles": [],
     "modifiees": [],
     "anomalies_du_site": [],
     "erreurs": []
