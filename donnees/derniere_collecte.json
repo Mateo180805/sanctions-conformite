@@ -1,24 +1,22 @@
 {
   "ACPR": {
-    "date": "2026-12-15",
+    "date": "2026-12-21",
     "lignes_dans_la_liste_officielle": 113,
     "decisions_dans_la_base": 111,
     "nouvelles": [],
-    "modifiees": [
-      "ACPR-2020-09"
-    ],
+    "modifiees": [],
     "anomalies_du_site": [],
     "erreurs": []
   },
   "AMF": {
-    "date": "2026-12-15",
-    "lignes_dans_la_liste_officielle": 282,
-    "decisions_dans_la_base": 282,
+    "date": "2026-12-21",
+    "lignes_dans_la_liste_officielle": 283,
+    "decisions_dans_la_base": 283,
     "nouvelles": [
-      "AMF-SAN-2026-09"
+      "AMF-SAN-2026-10"
     ],
     "modifiees": [
-      "AMF-SAN-2020-01"
+      "AMF-SAN-2021-18"
     ],
     "anomalies_du_site": [],
     "erreurs": []
